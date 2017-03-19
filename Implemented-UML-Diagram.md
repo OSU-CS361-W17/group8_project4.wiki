@@ -10,5 +10,4 @@ Instructions:
 Document created and provided by Chase McWhirt (mcwhirtc)
 
 Author: Bruce Garcia and Tsewei Peng
-[THIS IS THE UML](https://drive.google.com/file/d/0B6MMnQjPexiwWWVPVkNfTGI5MzQ/view?usp=sharing)
-umlproject4.png
+![Alt Text](https://drive.google.com/file/d/0B6MMnQjPexiwdVJvTkpjdC1UTlU/view?usp=sharing)
