@@ -13,6 +13,7 @@ As a player, I would like to select the difficulty of the game so that I can cha
 2. Select between easy or hard.
 3. Then click the “Confirm” button. 
 
+
 Author: Joshua Lioy
 
 As a player I would like the hard difficulty setting to randomly place the computer ships so that each game will be different from the last.
