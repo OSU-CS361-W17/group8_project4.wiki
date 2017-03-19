@@ -24,3 +24,9 @@ As a player I would like the hard difficulty setting to randomly place the compu
 
 ### Confirmation
 - This can be tested in the backend by writing jUnit tests for the computer ship placement class.
+
+----------------------------------------------------------------------------------------------
+
+Author: Tsewei Peng
+
+As a player I would like the 
