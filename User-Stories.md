@@ -29,4 +29,12 @@ As a player I would like the hard difficulty setting to randomly place the compu
 
 Author: Tsewei Peng
 
-As a player I would like the 
+As a player, I would like the hard difficulty setting computer AI to fire randomly at the player so that each game will be more interesting.
+
+### Conversation
+- When the user selects a coordinate to fire, the computer AI will fire at player randomly.
+- By random, it will not follow a certain guideline when fires, but will fire at distinctive coordinate points.
+
+### Confirmation
+- This can be tested by having a user to try playing it and see if the computer is indeed randomly firing at players.
+- Also, it can be confirmed by adding test cases in JUnit tests to ensure the function runs smoothly without any bugs
