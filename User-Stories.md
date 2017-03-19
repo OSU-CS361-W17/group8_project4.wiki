@@ -1,4 +1,5 @@
 Author: Bruce Garcia
+
 As a player, I would like to select the difficulty of the game so that I can challenge myself since I have played battleship before.
 
 Conversation:
